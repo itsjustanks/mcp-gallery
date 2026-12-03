@@ -1449,6 +1449,31 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.shisan12323/giky-api",
+        "title": "Giky API",
+        "description": "Browse media generation models and inspect their input schemas.",
+        "version": "1.0.0",
+        "websiteUrl": "https://gikyapi.com/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://gikyapi.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.github.itsjustanks/mcp-gallery": {
+          "displayName": "Giky API",
+          "category": "design",
+          "auth": "none",
+          "docsUrl": "https://gikyapi.com/docs/mcp/",
+          "verifiedAt": "2026-12-03"
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "io.github.upstash/context7",
         "title": "Context7",
         "description": "Fetch current, version-specific library documentation and code examples.",
@@ -1635,6 +1660,6 @@
     }
   ],
   "metadata": {
-    "count": 55
+    "count": 56
   }
 }
