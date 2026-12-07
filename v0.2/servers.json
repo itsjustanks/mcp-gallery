@@ -155,6 +155,31 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "app.ferryman.telo/telo",
+        "description": "Read synced Apple Health sleep, activity, Telo scores, and health log details with OAuth.",
+        "title": "Telo by BlynkAI",
+        "version": "1.0.1",
+        "websiteUrl": "https://telo.blynkai.app/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://api.incubator.blynkai.app/v1/health/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.github.itsjustanks/mcp-gallery": {
+          "displayName": "Telo Health by BlynkAI",
+          "category": "data",
+          "auth": "oauth",
+          "docsUrl": "https://telo.blynkai.app/apple-health-mcp/",
+          "verifiedAt": "2026-12-07"
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "app.linear/linear",
         "title": "Linear",
         "description": "Find, create, and update Linear issues, projects, and comments.",
@@ -2182,6 +2207,6 @@
     }
   ],
   "metadata": {
-    "count": 69
+    "count": 70
   }
 }
