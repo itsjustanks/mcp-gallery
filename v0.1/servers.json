@@ -1187,6 +1187,32 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "fast.zipline/mcp",
+        "title": "Zipline",
+        "description": "Read logs, rerun jobs and check costs of GitHub Actions runs on Zipline's Linux runners.",
+        "version": "1.0.0",
+        "websiteUrl": "https://zipline.fast",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://zipline.fast/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.github.itsjustanks/mcp-gallery": {
+          "displayName": "Zipline",
+          "category": "developer",
+          "iconUrl": "https://avatars.githubusercontent.com/u/204174999?v=4",
+          "auth": "oauth",
+          "docsUrl": "https://zipline.fast/docs/mcp",
+          "verifiedAt": "2026-12-28"
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "io.github.PostHog/mcp",
         "title": "PostHog",
         "description": "Query PostHog analytics, feature flags, and errors.",
@@ -1635,6 +1661,6 @@
     }
   ],
   "metadata": {
-    "count": 55
+    "count": 56
   }
 }
